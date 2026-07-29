@@ -1,6 +1,6 @@
 # Atelier Linux — Préparation d'un environnement IA
 
-Projet réalisé dans le cadre de la formation **Master 2 Business Intelligence** / **Orange Digital Center (ODC)**.
+Projet réalisé dans le cadre de ma formation **Orange Digital Center (ODC)**.
 
 L'objectif est de préparer, à la main puis de manière automatisée, un environnement Linux complet destiné à un projet d'intelligence artificielle : organisation des données, gestion des utilisateurs et des permissions, installation des outils, récupération d'un dataset, gestion des processus, sauvegarde et automatisation.
 
